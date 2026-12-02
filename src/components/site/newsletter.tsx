@@ -1,0 +1,67 @@
+"use client";
+
+import { useState, type FormEvent } from "react";
+import { Gift, Loader2, MailCheck } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Input } from "@/components/ui/input";
+import { useSubscribe } from "./use-subscribe";
+
+export function NewsletterSection() {
+  const { subscribe, loading } = useSubscribe();
+  const [email, setEmail] = useState("");
+  const [done, setDone] = useState(false);
+
+  const onSubmit = async (e: FormEvent) => {
+    e.preventDefault();
+    if (await subscribe(email, "newsletter-section")) setDone(true);
+  };
+
+  return (
+    <section id="newsletter" className="scroll-mt-20 px-4 py-14">
+      <div className="mx-auto max-w-2xl">
+        <Card className="border-primary/30 bg-gradient-to-br from-primary/10 via-background to-background">
+          <CardHeader className="text-center">
+            <div className="mx-auto mb-2 grid size-12 place-items-center rounded-full bg-primary/15 text-primary">
+              <Gift className="size-6" aria-hidden />
+            </div>
+            <CardTitle className="text-xl sm:text-2xl">The Expat Money Starter Kit</CardTitle>
+            <CardDescription className="text-base">
+              One free email when you join, then one short update per month: new guides, fee
+              changes that matter, and eligibility rules worth knowing. No spam, unsubscribe anytime.
+            </CardDescription>
+          </CardHeader>
+          <CardContent>
+            {done ? (
+              <div className="flex items-center justify-center gap-2 py-4 text-sm font-medium text-primary">
+                <MailCheck className="size-5" aria-hidden />
+                Check your inbox — your Starter Kit is on the way.
+              </div>
+            ) : (
+              <form onSubmit={onSubmit} className="flex flex-col gap-2 sm:flex-row" aria-label="Newsletter signup">
+                <label htmlFor="newsletter-email" className="sr-only">
+                  Your email address
+                </label>
+                <Input
+                  id="newsletter-email"
+                  type="email"
+                  required
+                  placeholder="you@example.com"
+                  value={email}
+                  onChange={(e) => setEmail(e.target.value)}
+                  className="h-11 flex-1"
+                />
+                <Button type="submit" disabled={loading} className="h-11">
+                  {loading ? <Loader2 className="size-4 animate-spin" aria-hidden /> : "Get the free kit"}
+                </Button>
+              </form>
+            )}
+            <p className="mt-3 text-center text-xs text-muted-foreground">
+              Join readers who landed in the US, UK and EU and set up their money in the right order.
+            </p>
+          </CardContent>
+        </Card>
+      </div>
+    </section>
+  );
+}
