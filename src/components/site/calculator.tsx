@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState, type FormEvent } from "react";
-import { ArrowRight, Calculator, CheckCircle2, Loader2, Lock, PiggyBank } from "lucide-react";
+import { ArrowRight, AlertCircle, Calculator, CheckCircle2, Loader2, Lock, PiggyBank } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
@@ -27,6 +27,7 @@ export function CalculatorSection() {
   const [unlocked, setUnlocked] = useState(false);
   const { subscribe, loading } = useSubscribe();
   const [email, setEmail] = useState("");
+  const [emailError, setEmailError] = useState<string | null>(null);
 
   const numericAmount = useMemo(() => {
     const n = Number.parseFloat(amount.replace(/[^0-9.]/g, ""));
@@ -43,10 +44,13 @@ export function CalculatorSection() {
 
   const onSubmit = async (e: FormEvent) => {
     e.preventDefault();
-    const ok = await subscribe(email, "fee-calculator");
-    if (ok) {
+    setEmailError(null);
+    const result = await subscribe(email, "fee-calculator");
+    if (result.ok) {
       sessionStorage.setItem("emh-subscribed", "1");
       setUnlocked(true);
+    } else {
+      setEmailError(result.error ?? "Please try again in a moment.");
     }
   };
 
@@ -212,30 +216,39 @@ export function CalculatorSection() {
                   </CardDescription>
                 </CardHeader>
                 <CardContent>
-                  <form onSubmit={onSubmit} className="flex flex-col gap-2 sm:flex-row" aria-label="Unlock detailed breakdown">
-                    <label htmlFor="calc-email" className="sr-only">
-                      Email address
-                    </label>
-                    <Input
-                      id="calc-email"
-                      type="email"
-                      required
-                      placeholder="you@example.com"
-                      value={email}
-                      onChange={(e) => setEmail(e.target.value)}
-                      className="h-11 flex-1"
-                    />
-                    <Button type="submit" disabled={loading} className="h-11">
-                      {loading ? (
-                        <Loader2 className="size-4 animate-spin" aria-hidden />
-                      ) : (
-                        <>
-                          Unlock my breakdown
-                          <ArrowRight className="ml-1 size-4" aria-hidden />
-                        </>
-                      )}
-                    </Button>
-                  </form>
+                  <div className="space-y-3">
+                    {emailError && (
+                      <Alert variant="destructive" role="alert">
+                        <AlertCircle className="size-4" aria-hidden />
+                        <AlertDescription>{emailError}</AlertDescription>
+                      </Alert>
+                    )}
+                    <form onSubmit={onSubmit} className="flex flex-col gap-2 sm:flex-row" aria-label="Unlock detailed breakdown">
+                      <label htmlFor="calc-email" className="sr-only">
+                        Email address
+                      </label>
+                      <Input
+                        id="calc-email"
+                        type="email"
+                        required
+                        placeholder="you@example.com"
+                        value={email}
+                        onChange={(e) => setEmail(e.target.value)}
+                        aria-invalid={emailError ? true : undefined}
+                        className="h-11 flex-1"
+                      />
+                      <Button type="submit" disabled={loading} className="h-11">
+                        {loading ? (
+                          <Loader2 className="size-4 animate-spin" aria-hidden />
+                        ) : (
+                          <>
+                            Unlock my breakdown
+                            <ArrowRight className="ml-1 size-4" aria-hidden />
+                          </>
+                        )}
+                      </Button>
+                    </form>
+                  </div>
                 </CardContent>
               </Card>
             )}
