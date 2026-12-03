@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Menu, Wallet } from "lucide-react";
+import { Menu } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger, SheetTitle } from "@/components/ui/sheet";
 import { useTheme } from "next-themes";
@@ -30,9 +30,7 @@ export function Header({ onNavigate, activeSection }: Props) {
           className="flex items-center gap-2 font-bold tracking-tight"
           aria-label={`${SITE.name} — go to top`}
         >
-          <span className="grid size-8 place-items-center rounded-lg bg-primary text-primary-foreground">
-            <Wallet className="size-4" aria-hidden />
-          </span>
+          <img src="/logo.svg" alt="" aria-hidden className="size-8 shrink-0" />
           <span className="text-sm sm:text-base">{SITE.name}</span>
         </button>
 
