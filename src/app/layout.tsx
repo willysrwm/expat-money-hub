@@ -1,9 +1,14 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Geist, Geist_Mono } from "next/font/google";
-import { Analytics } from "@vercel/analytics/react";
 import { ThemeProvider } from "@/components/ui/theme-provider";
 import "./globals.css";
+import { Toaster } from "@/components/ui/toaster";
 import { SITE } from "@/lib/data/site";
+
+// Google Analytics 4 — measurement ID can be overridden in Vercel via
+// NEXT_PUBLIC_GA_MEASUREMENT_ID without touching the code again.
+const GA_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || "G-B4KXC1YLC3";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -58,8 +63,17 @@ export default function RootLayout({
       >
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
           {children}
-          <Analytics />
+          <Toaster />
         </ThemeProvider>
+        <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
+        <Script id="ga4-init" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', '${GA_ID}');
+          `}
+        </Script>
       </body>
     </html>
   );
