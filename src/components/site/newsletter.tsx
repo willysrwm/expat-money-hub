@@ -46,7 +46,7 @@ export function NewsletterSection() {
                   You are in — your Starter Kit is ready.
                 </div>
                 <Button asChild className="w-full sm:w-auto">
-                  <a href="/expat-money-starter-kit.pdf" download onClick={trackDownload}>
+                  <a href="/Expat_Money_Starter_Kit.pdf" download onClick={trackDownload}>
                     Download the Starter Kit (PDF)
                   </a>
                 </Button>
