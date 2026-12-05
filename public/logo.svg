@@ -1,19 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Expat Money Hub logo">
-  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#007C4D"/>
-    <stop offset="1" stop-color="#2EB184"/>
-  </linearGradient></defs>
-  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
-  <circle cx="256" cy="256" r="168" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="14"/>
-  <g stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="14" stroke-linecap="round">
-    <line x1="256" y1="60" x2="256" y2="88"/>
-    <line x1="256" y1="424" x2="256" y2="452"/>
-    <line x1="60" y1="256" x2="88" y2="256"/>
-    <line x1="424" y1="256" x2="452" y2="256"/>
+<defs>
+    <linearGradient id="ic-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#007C4D"/>
+      <stop offset="1" stop-color="#2EB184"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#ic-bg)"/>
+  <g stroke="#FFFFFF" stroke-opacity="0.30" fill="none">
+    <circle cx="256" cy="256" r="150" stroke-width="16"/>
+    <ellipse cx="256" cy="256" rx="64" ry="150" stroke-width="12"/>
+    <ellipse cx="256" cy="256" rx="150" ry="64" stroke-width="12"/>
   </g>
-  <g transform="rotate(45 256 256)">
-    <polygon points="256,110 298,256 214,256" fill="#FFFFFF"/>
-    <polygon points="256,402 214,256 298,256" fill="#FFFFFF" fill-opacity="0.45"/>
-  </g>
-  <circle cx="256" cy="256" r="22" fill="#F5B841"/>
+  <line x1="196" y1="332" x2="336" y2="192" stroke="#FFFFFF" stroke-width="38" stroke-linecap="round"/>
+  <polygon points="376,152 359,211 317,169" fill="#FFFFFF"/>
+  <circle cx="170" cy="358" r="36" fill="#F5B841" stroke="#FFFFFF" stroke-width="10"/>
 </svg>

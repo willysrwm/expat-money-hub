@@ -1,0 +1,32 @@
+import type { MetadataRoute } from "next";
+import { ARTICLES } from "@/lib/data/articles";
+import { SITE } from "@/lib/data/site";
+
+// Served at https://expat-money-hub.vercel.app/sitemap.xml
+// Submit this URL once in Google Search Console → Sitemaps.
+// When you later add new article pages, add them to the list below (or map them from ARTICLES).
+export const dynamic = "force-static";
+
+function toLastModified(value: string): Date {
+  const d = new Date(value); // parses "November 2026" style strings
+  return Number.isNaN(d.getTime()) ? new Date() : d;
+}
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const base = SITE.url;
+
+  return [
+    {
+      url: base,
+      lastModified: new Date(),
+      changeFrequency: "weekly",
+      priority: 1,
+    },
+    ...ARTICLES.map((article) => ({
+      url: `${base}/guides/${article.slug}`,
+      lastModified: toLastModified(article.updated),
+      changeFrequency: "weekly" as const,
+      priority: 0.8,
+    })),
+  ];
+}
