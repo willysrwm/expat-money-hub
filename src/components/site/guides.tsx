@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { ArrowLeft, BookOpen, Clock3, Search } from "lucide-react";
 import { Alert, AlertDescription } from "@/components/ui/alert";
 import { Badge } from "@/components/ui/badge";
@@ -16,12 +17,7 @@ import { FTC_DISCLOSURE, NO_ADVICE_NOTICE } from "@/lib/data/affiliates";
 import { SITE } from "@/lib/data/site";
 import { AffiliateButton } from "./affiliate-button";
 
-type Props = {
-  openSlug: string | null;
-  onOpenArticle: (slug: string | null) => void;
-};
-
-function Block({ block, onOpenCalculator }: { block: ArticleBlock; onOpenCalculator: () => void }) {
+export function Block({ block }: { block: ArticleBlock }) {
   switch (block.type) {
     case "p":
       return <p className="text-[15px] leading-7 text-foreground/90">{block.text}</p>;
@@ -101,22 +97,19 @@ function Block({ block, onOpenCalculator }: { block: ArticleBlock; onOpenCalcula
   }
 }
 
-function ArticleView({
-  article,
-  onBack,
-  onOpenCalculator,
-}: {
+type ArticleViewProps = {
   article: Article;
-  onBack: () => void;
-  onOpenCalculator: () => void;
-}) {
-  const h2s = article.blocks.filter((b): b is Extract<ArticleBlock, { type: "h2" }> => b.type === "h2");
+  related?: Article[];
+};
 
+export function ArticleView({ article, related = [] }: ArticleViewProps) {
   return (
-    <article className="mx-auto max-w-3xl px-4 pb-16 pt-8">
-      <Button variant="ghost" size="sm" onClick={onBack} className="mb-6 -ml-2 text-muted-foreground">
-        <ArrowLeft className="mr-1 size-4" aria-hidden />
-        All guides
+    <article className="mx-auto max-w-3xl px-4 pb-10 pt-6">
+      <Button asChild variant="ghost" size="sm" className="mb-6 -ml-2 text-muted-foreground">
+        <Link href="/#guides">
+          <ArrowLeft className="mr-1 size-4" aria-hidden />
+          All guides
+        </Link>
       </Button>
 
       <Badge variant="secondary" className="mb-3">
@@ -136,9 +129,29 @@ function ArticleView({
 
       <div className="mt-6 space-y-4">
         {article.blocks.map((block, i) => (
-          <Block key={i} block={block} onOpenCalculator={onOpenCalculator} />
+          <Block key={i} block={block} />
         ))}
       </div>
+
+      {related.length > 0 && (
+        <section className="mt-10" aria-label="Related guides">
+          <h2 className="text-lg font-bold tracking-tight">Keep reading</h2>
+          <div className="mt-3 grid gap-3 sm:grid-cols-2">
+            {related.map((r) => (
+              <Link key={r.slug} href={`/guides/${r.slug}`} className="group">
+                <Card className="h-full pt-0 transition-shadow group-hover:shadow-md">
+                  <CardHeader className="pb-2">
+                    <CardTitle className="text-sm leading-snug group-hover:text-primary">{r.title}</CardTitle>
+                  </CardHeader>
+                  <CardContent className="pb-4">
+                    <CardDescription className="line-clamp-2 text-xs">{r.metaDescription}</CardDescription>
+                  </CardContent>
+                </Card>
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
 
       <div className="mt-10 rounded-xl border bg-muted/40 p-5">
         <p className="text-sm font-semibold">Found this useful?</p>
@@ -146,28 +159,15 @@ function ArticleView({
           Join the free newsletter: one short email per month with fee changes, eligibility updates
           and new guides — written for people starting their money life abroad.
         </p>
-        <Button className="mt-3" onClick={() => document.getElementById("newsletter")?.scrollIntoView({ behavior: "smooth" })}>
-          Get the Expat Money Starter Kit
+        <Button asChild className="mt-3">
+          <Link href="/#newsletter">Get the Expat Money Starter Kit</Link>
         </Button>
       </div>
     </article>
   );
 }
 
-export function GuidesSection({ openSlug, onOpenArticle }: Props) {
-  if (openSlug) {
-    const article = ARTICLES.find((a) => a.slug === openSlug);
-    if (article) {
-      return (
-        <ArticleView
-          article={article}
-          onBack={() => onOpenArticle(null)}
-          onOpenCalculator={() => onOpenArticle(null)}
-        />
-      );
-    }
-  }
-
+export function GuidesSection() {
   return (
     <section id="guides" className="scroll-mt-20 px-4 py-14">
       <div className="mx-auto max-w-5xl">
@@ -184,29 +184,23 @@ export function GuidesSection({ openSlug, onOpenArticle }: Props) {
 
         <div className="grid gap-4 md:grid-cols-3">
           {ARTICLES.map((article) => (
-            <Card
-              key={article.slug}
-              className="group cursor-pointer pt-0 transition-shadow hover:shadow-md"
-              onClick={() => onOpenArticle(article.slug)}
-              role="button"
-              tabIndex={0}
-              onKeyDown={(e) => (e.key === "Enter" || e.key === " ") && onOpenArticle(article.slug)}
-              aria-label={`Read guide: ${article.title}`}
-            >
-              <CardHeader className="pb-3">
-                <Badge variant="outline" className="w-fit text-[11px] font-normal text-muted-foreground">
-                  {article.targetKeyword}
-                </Badge>
-                <CardTitle className="text-base leading-snug group-hover:text-primary">{article.title}</CardTitle>
-              </CardHeader>
-              <CardContent className="pb-5">
-                <CardDescription className="line-clamp-3">{article.metaDescription}</CardDescription>
-                <p className="mt-3 flex items-center gap-1 text-xs text-muted-foreground">
-                  <Clock3 className="size-3" aria-hidden />
-                  {article.readMinutes} min · Updated {article.updated}
-                </p>
-              </CardContent>
-            </Card>
+            <Link key={article.slug} href={`/guides/${article.slug}`} className="group" aria-label={`Read guide: ${article.title}`}>
+              <Card className="h-full pt-0 transition-shadow group-hover:shadow-md">
+                <CardHeader className="pb-3">
+                  <Badge variant="outline" className="w-fit text-[11px] font-normal text-muted-foreground">
+                    {article.targetKeyword}
+                  </Badge>
+                  <CardTitle className="text-base leading-snug group-hover:text-primary">{article.title}</CardTitle>
+                </CardHeader>
+                <CardContent className="pb-5">
+                  <CardDescription className="line-clamp-3">{article.metaDescription}</CardDescription>
+                  <p className="mt-3 flex items-center gap-1 text-xs text-muted-foreground">
+                    <Clock3 className="size-3" aria-hidden />
+                    {article.readMinutes} min · Updated {article.updated}
+                  </p>
+                </CardContent>
+              </Card>
+            </Link>
           ))}
         </div>
 
@@ -217,5 +211,3 @@ export function GuidesSection({ openSlug, onOpenArticle }: Props) {
     </section>
   );
 }
-
-export { ArticleView };
