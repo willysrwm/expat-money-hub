@@ -35,6 +35,7 @@ export const metadata: Metadata = {
     "expat money guides",
   ],
   authors: [{ name: SITE.author }],
+  alternates: { canonical: "/" },
   openGraph: {
     title: SITE.name,
     description: SITE.description,
@@ -42,15 +43,22 @@ export const metadata: Metadata = {
     siteName: SITE.name,
     type: "website",
     locale: SITE.locale,
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: `${SITE.name} — ${SITE.tagline}` }],
   },
   twitter: {
     card: "summary_large_image",
     title: SITE.name,
     description: SITE.description,
+    images: ["/og-image.png"],
   },
   robots: { index: true, follow: true },
   icons: {
-    icon: [{ url: "/logo.svg", type: "image/svg+xml" }],
+    icon: [
+      { url: "/logo.svg", type: "image/svg+xml" },
+      { url: "/favicon.ico", sizes: "48x48", type: "image/x-icon" },
+      { url: "/icon-192.png", sizes: "192x192", type: "image/png" },
+    ],
+    apple: "/apple-touch-icon.png",
   },
 };
 
