@@ -1,13 +1,13 @@
 export const SITE = {
-  name: "Expat Money Hub",
+  name: "Expat Money Lab",
   tagline: "Banking, cards & investing guides for people starting fresh abroad",
   description:
     "Practical, tested guides for new arrivals and expats: open US bank accounts without credit history, avoid hidden transfer fees, and pick beginner-friendly brokers.",
-  // TODO: replace with your real Vercel subdomain after deployment (e.g. https://expat-money-hub.vercel.app)
-  url: "https://expat-money-hub.vercel.app",
-  // TODO: buy this custom domain (~10 USD/year) as soon as first revenue arrives, then add it in Vercel → Settings → Domains
-  plannedDomain: "expatmoneyhub.com",
-  author: "The Expat Money Hub Team", // TODO: replace with your real author name (E-E-A-T matters for SEO)
+  // Custom domain bought on Cloudflare. IMPORTANT: add this domain in Vercel
+  // (Settings → Domains) and wait for "Valid Configuration" BEFORE uploading
+  // this file, so canonical/sitemap/OG URLs point to a live domain.
+  url: "https://expatmoneylab.com",
+  author: "The Expat Money Lab Team", // TODO: replace with your real author name (E-E-A-T matters for SEO)
   foundedYear: 2026,
   locale: "en_US",
 };
