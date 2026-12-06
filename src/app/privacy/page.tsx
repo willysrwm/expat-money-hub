@@ -4,7 +4,7 @@ import { SITE } from "@/lib/data/site";
 import { FTC_DISCLOSURE, NO_ADVICE_NOTICE } from "@/lib/data/affiliates";
 
 // TODO: replace with your real contact email before going live (or ask me to insert it).
-const CONTACT_EMAIL = "genius.biz.company@gmail.com";
+const CONTACT_EMAIL = "contact@expatmoneylab.com";
 
 export const metadata: Metadata = {
   title: `Privacy Policy — ${SITE.name}`,
