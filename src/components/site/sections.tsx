@@ -239,6 +239,12 @@ export function Footer({ onNavigate }: { onNavigate: (id: string) => void }) {
             >
               Affiliate disclosure
             </button>
+            <a
+              href="/privacy"
+              className="text-left text-muted-foreground transition-colors hover:text-foreground"
+            >
+              Privacy Policy
+            </a>
           </nav>
         </div>
         <Separator className="my-5" />
