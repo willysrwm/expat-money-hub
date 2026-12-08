@@ -1,3 +1,5 @@
+// FILE LOCATION: src/lib/data/articles.ts — all 9 guides' content lives here.
+// To add a new guide: copy the shape of an existing entry and append it to ARTICLES.
 import { PARTNERS } from "./affiliates";
 
 export type ArticleBlock =
@@ -641,6 +643,317 @@ export const ARTICLES: Article[] = [
           {
             q: "Is my money protected if the broker fails?",
             a: "Regulated brokers segregate client funds and participate in investor-compensation schemes per region (SIPC in the US, FSCS in the UK, similar EU schemes). That protection covers broker failure — not market losses. Confirm the exact scheme on the official site before funding.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "send-money-home-low-fees-any-country",
+    title: "Send Money Home Without Losing 10%: The Global Remittance Guide",
+    metaDescription:
+      "The global average remittance cost has hovered around 6% for years. Here is exactly where transfer fees hide, corridor by corridor, and how to keep more of every paycheck.",
+    targetKeyword: "cheapest way to send money home",
+    secondaryKeywords: [
+      "international money transfer fees",
+      "remittance fees by country",
+      "send money abroad low fees",
+      "wise vs western union fees",
+    ],
+    readMinutes: 9,
+    updated: "December 2026",
+    blocks: [
+      {
+        type: "p",
+        text: "You worked the whole month, the money finally arrives — and by the time it reaches your family, somewhere between 4% and 10% of it has evaporated. The global remittance market moves hundreds of billions every year, and the World Bank has tracked a global average cost stuck around 6% for years. On a $300 transfer, that is a phone bill plus groceries — gone. This guide explains exactly where that money goes, corridor by corridor, and how to get it back.",
+      },
+      { type: "h2", text: "Where the money actually goes" },
+      {
+        type: "p",
+        text: "Every international transfer has up to three separate costs, and the advertised \"fee\" is usually only the first one:",
+      },
+      {
+        type: "list",
+        items: [
+          "The fixed transfer fee — what you see upfront, typically $0–10 depending on method and amount.",
+          "The exchange-rate margin — the hidden one: the provider gives you a worse rate than the real mid-market rate you can see on Google. This is often 1–4%, and it is where banks make most of their money.",
+          "Intermediary and receiving charges — SWIFT wires hop through correspondent banks that can each deduct a fee, and some receiving banks charge an incoming fee too.",
+        ],
+      },
+      { type: "h2", text: "The four main ways to send money home" },
+      {
+        type: "table",
+        head: ["Method", "Typical total cost", "Speed", "What the recipient needs"],
+        rows: [
+          ["Bank wire (SWIFT)", "Often the most expensive — fixed fee + FX margin + intermediary deductions", "1–5 business days", "A bank account, sometimes in a specific currency"],
+          ["Cash transfer agents (storefront networks)", "Commonly 3–10% depending on corridor and payout method", "Minutes to same day", "ID for cash pickup, or a bank account"],
+          ["Multi-currency providers (Wise and similar)", "Close to the mid-market rate + small transparent fee", "Minutes to 1–2 days", "A bank account, or a mobile wallet where supported"],
+          ["Peer-to-peer and crypto", "Highly variable — sometimes cheap, always riskier", "Minutes to hours", "Technical setup; check your country's rules first"],
+        ],
+      },
+      {
+        type: "tip",
+        text: "Compare your exact corridor before every large transfer, not once a year: pricing differs enormously by country pair and changes often. A live quote on the provider's website takes two minutes.",
+      },
+      { type: "h2", text: "Why the country pair changes everything" },
+      {
+        type: "p",
+        text: "The same provider can be excellent on one corridor and mediocre on another, because local payout networks, currency pairs and regulation differ. A transfer from the US to Mexico is one of the most competitive corridors in the world, with many options under 3%; a route involving a thinly traded currency or a country with capital controls can cost far more. The rule is simple: never assume — check your exact pair.",
+      },
+      { type: "h3", text: "High-competition corridors (US, UK, EU → Mexico, India, Philippines, Nigeria and similar)" },
+      {
+        type: "p",
+        text: "Where volume is high, providers fight on price: multi-currency providers usually sit at or near the top of comparisons, and cash agents discount aggressively too. You can realistically keep the total cost around 2–3% or less if you avoid bank wires.",
+      },
+      { type: "h3", text: "Thin or restricted corridors" },
+      {
+        type: "p",
+        text: "For currencies with capital controls or low liquidity, options shrink. There, priorities change: confirm the recipient can actually receive the money (some platforms do not deliver to local banks), check whether a mobile-wallet payout is supported, and be extra careful with informal channels — \"cheap\" is not worth the risk when there is no recourse if something goes wrong.",
+      },
+      {
+        type: "cta",
+        partnerId: "wise",
+        heading: "The transparent option we use ourselves",
+        text: "Wise shows the exact fee and uses the real mid-market rate before you confirm — on many corridors it is the cheapest or second-cheapest option, and the price you see is the price you pay.",
+        buttonLabel: "Check the rate for your corridor",
+      },
+      { type: "h2", text: "Four questions to answer before every transfer" },
+      {
+        type: "list",
+        items: [
+          "What is the TOTAL cost including the exchange rate — not just the fee? Enter the amount in the provider's calculator and compare the amount your recipient will actually receive.",
+          "How will the recipient get the money — bank deposit, cash pickup, mobile wallet? A cheap transfer to a payout method they cannot use is not cheap.",
+          "How fast do they need it? Emergencies justify a premium; monthly remittances do not.",
+          "What happens if something goes wrong? Regulated providers with trackable transfers beat informal channels, every single time.",
+        ],
+      },
+      { type: "h2", text: "Small habits that compound" },
+      {
+        type: "list",
+        items: [
+          "Send larger amounts less often: a $0–5 fixed fee hurts far more on a $100 transfer than on a $400 one.",
+          "Send on weekdays when possible: many providers apply a small FX weekend markup because markets are closed.",
+          "Keep money in the original currency until it reaches the provider's conversion — letting your card or bank convert \"for convenience\" usually costs extra.",
+        ],
+      },
+      { type: "h2", text: "FAQ" },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "Why do banks cost so much more than apps?",
+            a: "Banks run transfers through the SWIFT correspondent network, apply a retail exchange-rate margin, and often add receiving fees on the other side. Modern providers use local payment rails and price the FX separately — competition and transparency, not magic.",
+          },
+          {
+            q: "Is the exchange rate the same on weekends?",
+            a: "Usually not: currency markets close over the weekend, so many providers apply a weekend markup. If your transfer is not urgent, send it on a weekday.",
+          },
+          {
+            q: "What does my recipient need?",
+            a: "For bank deposits: their account details and, in some countries, ID matching the account name. For cash pickup: a reference number and ID. For mobile wallets: a registered wallet in their name. The provider shows the exact requirements before you pay.",
+          },
+          {
+            q: "Are there limits on how much I can send?",
+            a: "Yes, but they are usually generous for verified accounts: identity verification unlocks higher limits, and large transfers are perfectly normal. Expect extra questions about the source of funds on very large amounts — that is anti-fraud regulation, not hostility.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "multi-currency-account-digital-nomads",
+    title: "The Multi-Currency Money Setup Digital Nomads Actually Use",
+    metaDescription:
+      "Paid in USD, renting in EUR, spending in baht? Here is the three-layer multi-currency account stack nomads use to cut conversion fees, keep cards working, and stay safe anywhere.",
+    targetKeyword: "best multi currency account for digital nomads",
+    secondaryKeywords: [
+      "wise vs revolut digital nomads",
+      "multi currency card travel fees",
+      "banking without fixed address",
+    ],
+    readMinutes: 8,
+    updated: "December 2026",
+    blocks: [
+      {
+        type: "p",
+        text: "Your salary lands in dollars, your rent is in euros, this month's country uses baht, and your home-country bank still texts you about suspicious foreign activity. Every border you cross without adjusting your money setup costs real money — in conversion fees, ATM charges and declined cards. Here is the setup long-term nomads converge on, layer by layer.",
+      },
+      { type: "h2", text: "The three-layer nomad money stack" },
+      {
+        type: "list",
+        items: [
+          "Layer 1 — Receive: an account that can receive like a local in your main income currencies (USD, EUR, GBP and more), so clients and employers pay domestic transfers instead of expensive international ones.",
+          "Layer 2 — Spend: a card with low foreign-transaction fees and honest exchange rates, usable in as many countries as possible, with instant freeze/unfreeze from your phone.",
+          "Layer 3 — Backup: a second provider and a home bank you keep alive but quiet — for the week one provider has \"temporary security checks\" right when you land somewhere new.",
+        ],
+      },
+      { type: "h2", text: "Layer 1: receiving money like a local" },
+      {
+        type: "p",
+        text: "The multi-currency account changed nomad life more than any other fintech product. A Wise account gives you local account details in several major currencies — a US account number and routing number, a European IBAN, a UK sort code — so you can invoice clients in their currency and receive the money as a domestic transfer. You then convert only what you need, at the mid-market rate, when you need it. That combination — receive local, convert on demand — is what saves remote workers the 2–4% they used to lose on every payment.",
+      },
+      {
+        type: "cta",
+        partnerId: "wise",
+        heading: "The receiving layer we recommend",
+        text: "Wise gives you local account details in multiple currencies and converts at the mid-market rate with the fee shown upfront — built for people paid across borders.",
+        buttonLabel: "Open a Wise account",
+      },
+      { type: "h2", text: "Layer 2: the card you actually travel with" },
+      {
+        type: "p",
+        text: "Revolut is the nomad favorite for the spending layer: multi-currency balances, a card that spends the local currency without the usual foreign-transaction markup, in-app exchange, budgeting, and features like disposable virtual cards for sketchy Wi-Fi zones. Its weekend FX markup and some ATM limits are the honest costs to know about; plan larger conversions for weekdays. Used together — Wise to receive and hold, Revolut to spend day to day — the two cover most nomad needs.",
+      },
+      {
+        type: "cta",
+        partnerId: "revolut",
+        heading: "The spending layer",
+        text: "Revolut combines multi-currency exchange, a low-fee travel card and instant card controls in one app — popular with people who change countries often.",
+        buttonLabel: "See Revolut's offer",
+      },
+      { type: "h2", text: "Layer 3: what to do with your home bank" },
+      {
+        type: "p",
+        text: "Do not close it. Your home bank is your anchor: it receives official documents, it can receive emergency transfers, and it proves financial continuity if you ever need to show history. The mistakes to avoid are different: never let it die from inactivity (one small recurring transfer keeps it open), and never use it for travel spending — its foreign-transaction fees are exactly what you are escaping.",
+      },
+      {
+        type: "table",
+        head: ["Layer", "Wise", "Revolut", "Home bank"],
+        rows: [
+          ["Receive client payments", "Local account details in several currencies", "Account details vary by region", "Full bank credentials — slow and expensive internationally"],
+          ["Card spending", "Card available in many regions, honest FX", "Strong travel card, instant controls", "Foreign-transaction fees, often blocked abroad"],
+          ["ATM withdrawals", "Fair allowances, fees shown upfront", "Allowances depend on plan", "Worst option abroad"],
+          ["Fixed address required", "No", "No", "Yes"],
+          ["Best for", "Getting paid and holding currencies", "Daily spending on the move", "Documents, backups, staying alive"],
+        ],
+      },
+      { type: "h2", text: "The fees that surprise nomads (and how to dodge them)" },
+      {
+        type: "list",
+        items: [
+          "Dynamic currency conversion: when a terminal offers to charge you in your home currency \"for convenience\" — always refuse and pay in the local currency. DCC margins can reach 3–7%.",
+          "Weekend FX markups on conversion apps: markets close Saturday–Sunday; convert on weekdays when it can wait.",
+          "ATM operator fees independent of your provider's allowance: use bank-affiliated machines and withdraw less often, larger amounts.",
+          "Card freeze drama: travel notices and instant freeze exist in most apps — a 10-second tap prevents a 3-day headache.",
+        ],
+      },
+      {
+        type: "tip",
+        text: "Split your money across two providers from day one. Card declined, account under review, app down in a new country — the nomads who never panic are the ones who can always pay from the other account.",
+      },
+      { type: "h2", text: "Safety and paperwork basics" },
+      {
+        type: "p",
+        text: "Keep records of your income sources (invoices, contracts) — banks and regulators ask when amounts grow, and visa applications increasingly ask for proof of income too. None of this is tax advice: residency rules are country-specific and genuinely consequential, so a consultation with a tax professional beats any blog, including this one. What you can control cheaply: two providers, cards frozen when unused, and no more than a week's spending in cash.",
+      },
+      { type: "h2", text: "FAQ" },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "Can I open these accounts without a fixed address?",
+            a: "Yes — that is largely their point. Wise and Revolut accept applicants in many countries and do not require a local address the way traditional banks do. You will still pass standard identity verification (passport, sometimes proof of address somewhere).",
+          },
+          {
+            q: "Wise or Revolut — do I need both?",
+            a: "Most long-term nomads end up with both, used for different layers: Wise for receiving and converting larger amounts, Revolut for the card and daily spending. Starting with the one that fixes your biggest current leak is the pragmatic answer.",
+          },
+          {
+            q: "What about taxes when I am paid across borders?",
+            a: "Receiving money is the easy part; where you legally owe tax depends on residency rules that differ by country and change over time. Keep clean records of what you received and where you were — and get a professional opinion before making residency decisions. This guide is not tax advice.",
+          },
+          {
+            q: "Do these accounts replace a bank?",
+            a: "For day-to-day money life, largely yes. But they are e-money or non-bank institutions in most jurisdictions, not licensed banks — protection schemes differ from deposit insurance. That is one more reason the home bank stays open as your anchor.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "get-paid-remote-work-anywhere",
+    title: "Getting Paid From Abroad: How Remote Workers and Freelancers Receive International Payments",
+    metaDescription:
+      "Clients in the US, UK or EU, and you somewhere else? Compare SWIFT wires, platforms and multi-currency account details — and keep 2–4% of every invoice instead of losing it.",
+    targetKeyword: "how to receive international payments as a freelancer",
+    secondaryKeywords: [
+      "get paid in usd as a freelancer abroad",
+      "wise account details for clients",
+      "receive money from foreign clients",
+    ],
+    readMinutes: 8,
+    updated: "December 2026",
+    blocks: [
+      {
+        type: "p",
+        text: "The contract is signed, the invoice sent, and then reality: the client in New York pays $2,000, and $60 disappears in wire fees, correspondent charges and a bad exchange rate before the money reaches you. Getting paid internationally is a solved problem — most freelancers just have not been shown the solved version. Here are the four rails, honestly compared, and the setup that keeps 2–4% more of every invoice.",
+      },
+      { type: "h2", text: "The four ways money crosses borders (and what each really costs)" },
+      {
+        type: "table",
+        head: ["Rail", "Typical cost to you", "Speed", "Best for"],
+        rows: [
+          ["SWIFT bank wire", "Fixed fee ($15–50) + FX margin + possible intermediary deductions", "1–5 business days", "Large one-off payments; clients who insist on banks"],
+          ["Work platforms (Upwork and similar)", "Platform commission + withdrawal fees", "Varies by platform", "Finding clients — accept the fee as rent"],
+          ["Multi-currency account details (Wise)", "Near zero to receive; small transparent fee to convert", "Same day to 1–2 days", "Recurring clients in USD, EUR, GBP — the freelancer default"],
+          ["Stablecoins / crypto", "Network fees, highly variable", "Minutes to hours", "Specific niches; check your country's rules and tax treatment first"],
+        ],
+      },
+      { type: "h2", text: "The setup that works for most remote workers" },
+      {
+        type: "p",
+        text: "Open a multi-currency account and request local account details in your clients' currencies. With Wise, that means a US account number and ACH routing number for American clients, an IBAN for European ones, a UK sort code for British ones. You then invoice those clients exactly like a local vendor: they make a domestic transfer (free or nearly), and the money arrives in your multi-currency balance. You convert to your home currency when the rate and your needs align — not at invoice time, when the provider picks the rate for you.",
+      },
+      {
+        type: "cta",
+        partnerId: "wise",
+        heading: "Receive like a local in multiple currencies",
+        text: "Wise account details let clients pay you with a simple local transfer in USD, EUR, GBP and more — you keep the mid-market rate and see every fee upfront.",
+        buttonLabel: "Get your account details",
+      },
+      { type: "h2", text: "Invoicing in the client's currency: the rules that matter" },
+      {
+        type: "list",
+        items: [
+          "Quote and invoice in the client's currency — it removes their objection and moves your conversion decision to later, when you control it.",
+          "State the account details for their currency explicitly on the invoice: a local transfer only costs the client nothing if it runs on the local rail.",
+          "Add the sentence that saves relationships: \"Bank fees on your side are covered — please send the full invoice amount.\" Receiving fees are the client's side to configure, not yours to absorb.",
+          "Date your conversion: converting monthly in batches beats converting every payment — fewer fixed fees, better average rate, cleaner books.",
+        ],
+      },
+      { type: "h2", text: "The paperwork your clients may ask for" },
+      {
+        type: "p",
+        text: "Two documents come up constantly. First, the invoice itself: your name or business, a clear service description, amount and currency, payment details, and the country you operate from. Second, for US clients, a W-8BEN: a one-page form confirming you are not a US person, which typically exempts your service income from US withholding. It looks official and intimidating; it takes ten minutes, and your client's finance team will thank you for sending it before the first payment instead of after.",
+      },
+      {
+        type: "tip",
+        text: "Send the W-8BEN with your first invoice, unprompted. It signals you have done this before, and it removes the most common excuse for delayed first payments.",
+      },
+      { type: "h2", text: "What about taxes?" },
+      {
+        type: "p",
+        text: "This guide is about moving money, not about where you owe tax. Residency rules determine your obligations, they differ by country, and they change — a local accountant in your country of residence is worth more than any article on this topic. What you can do right now, for free: keep every invoice, every contract and a simple ledger of what arrived, from where, in which currency. Future you — and your accountant, and any visa officer asking for proof of income — will be grateful.",
+      },
+      { type: "h2", text: "FAQ" },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "My client insists on a bank wire. What should I do?",
+            a: "Accept it for large payments, and check who pays which fee before sending details: wires have three cost layers (sending fee, intermediary deductions, receiving fee). For recurring smaller payments, show them the math — a Wise transfer or paying into your local account details is faster and cheaper for both of you.",
+          },
+          {
+            q: "Do platforms like Upwork make all this obsolete?",
+            a: "No — they solve client-finding, and their fees buy trust and dispute protection. But once you find direct clients, moving payment to your own account details (when the platform allows it) is typically the single biggest fee saving available to you.",
+          },
+          {
+            q: "Which currency should I invoice in?",
+            a: "The client's currency, almost always. Invoicing in your home currency forces the client to absorb conversion risk — or to refuse. When you convert becomes your decision, on your schedule, at rates you choose.",
+          },
+          {
+            q: "How do I prove my income for visas or loans?",
+            a: "Keep a paper trail: contracts, invoices, and account statements showing the deposits. Multi-currency accounts generate proper statements; ask support for them. Consistency (same name on contracts and account) matters more than the amount.",
           },
         ],
       },
