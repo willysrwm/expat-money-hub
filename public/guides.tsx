@@ -1,5 +1,7 @@
 "use client";
 
+// FILE LOCATION: src/components/site/guides.tsx — guide cards grid + article renderer.
+// New guides are added in src/lib/data/articles.ts — nothing to change here for content.
 import Link from "next/link";
 import { ArrowLeft, BookOpen, Clock3, Search } from "lucide-react";
 import { Alert, AlertDescription } from "@/components/ui/alert";
@@ -174,11 +176,12 @@ export function GuidesSection() {
         <div className="mb-8 text-center">
           <h2 className="flex items-center justify-center gap-2 text-2xl font-bold tracking-tight sm:text-3xl">
             <Search className="size-6 text-primary" aria-hidden />
-            Guides for New Arrivals
+            Guides for newcomers, nomads &amp; freelancers
           </h2>
           <p className="mx-auto mt-2 max-w-xl text-muted-foreground">
-            Every guide answers one specific question newcomers actually Google — tested against
-            official provider documentation, no fluff.
+            Every guide answers one specific question people actually Google — tested against
+            official provider documentation, no fluff. From no-credit-history banking to worldwide
+            remittances, the US, UK, EU and beyond.
           </p>
         </div>
 
@@ -187,7 +190,7 @@ export function GuidesSection() {
             <Link key={article.slug} href={`/guides/${article.slug}`} className="group" aria-label={`Read guide: ${article.title}`}>
               <Card className="h-full pt-0 transition-shadow group-hover:shadow-md">
                 <CardHeader className="pb-3">
-                  <Badge variant="outline" className="w-fit text-[11px] font-normal text-muted-foreground">
+                  <Badge variant="outline" className="w-fit max-w-full shrink whitespace-normal text-[11px] font-normal text-muted-foreground">
                     {article.targetKeyword}
                   </Badge>
                   <CardTitle className="text-base leading-snug group-hover:text-primary">{article.title}</CardTitle>

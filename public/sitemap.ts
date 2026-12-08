@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { ARTICLES } from "@/lib/data/articles";
 import { SITE } from "@/lib/data/site";
 
-// Served at https://expat-money-hub.vercel.app/sitemap.xml
+// Served at https://expatmoneylab.com/sitemap.xml
 // Submit this URL once in Google Search Console → Sitemaps.
 // When you later add new article pages, add them to the list below (or map them from ARTICLES).
 export const dynamic = "force-static";
@@ -28,5 +28,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly" as const,
       priority: 0.8,
     })),
+    {
+      url: `${base}/privacy`,
+      lastModified: new Date(),
+      changeFrequency: "yearly" as const,
+      priority: 0.3,
+    },
+    {
+      url: `${base}/how-we-test`,
+      lastModified: new Date(),
+      changeFrequency: "yearly" as const,
+      priority: 0.5,
+    },
   ];
 }
