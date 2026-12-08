@@ -1,5 +1,8 @@
 "use client";
 
+// FILE LOCATION: src/components/site/header.tsx — sticky header for the homepage.
+// "How We Test" links to the standalone page /how-we-test instead of scrolling.
+import Link from "next/link";
 import { useState } from "react";
 import { Menu } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -35,18 +38,28 @@ export function Header({ onNavigate, activeSection }: Props) {
         </button>
 
         <nav className="hidden items-center gap-1 md:flex" aria-label="Main navigation">
-          {NAV_ITEMS.map((item) => (
-            <button
-              key={item.id}
-              onClick={() => go(item.id)}
-              className={`rounded-md px-3 py-1.5 text-sm transition-colors hover:bg-accent hover:text-accent-foreground ${
-                activeSection === item.id ? "bg-accent font-medium text-accent-foreground" : "text-muted-foreground"
-              }`}
-              aria-current={activeSection === item.id ? "true" : undefined}
-            >
-              {item.label}
-            </button>
-          ))}
+          {NAV_ITEMS.map((item) =>
+            item.id === "trust" ? (
+              <Link
+                key={item.id}
+                href="/how-we-test"
+                className="rounded-md px-3 py-1.5 text-sm text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground"
+              >
+                {item.label}
+              </Link>
+            ) : (
+              <button
+                key={item.id}
+                onClick={() => go(item.id)}
+                className={`rounded-md px-3 py-1.5 text-sm transition-colors hover:bg-accent hover:text-accent-foreground ${
+                  activeSection === item.id ? "bg-accent font-medium text-accent-foreground" : "text-muted-foreground"
+                }`}
+                aria-current={activeSection === item.id ? "true" : undefined}
+              >
+                {item.label}
+              </button>
+            )
+          )}
         </nav>
 
         <div className="flex items-center gap-1.5">
@@ -68,17 +81,28 @@ export function Header({ onNavigate, activeSection }: Props) {
             <SheetContent side="right" className="w-64">
               <SheetTitle className="sr-only">Menu</SheetTitle>
               <nav className="mt-6 flex flex-col gap-1" aria-label="Mobile navigation">
-                {NAV_ITEMS.map((item) => (
-                  <button
-                    key={item.id}
-                    onClick={() => go(item.id)}
-                    className={`rounded-md px-3 py-2.5 text-left text-sm transition-colors hover:bg-accent ${
-                      activeSection === item.id ? "bg-accent font-medium" : ""
-                    }`}
-                  >
-                    {item.label}
-                  </button>
-                ))}
+                {NAV_ITEMS.map((item) =>
+                  item.id === "trust" ? (
+                    <Link
+                      key={item.id}
+                      href="/how-we-test"
+                      onClick={() => setOpen(false)}
+                      className="rounded-md px-3 py-2.5 text-left text-sm transition-colors hover:bg-accent"
+                    >
+                      {item.label}
+                    </Link>
+                  ) : (
+                    <button
+                      key={item.id}
+                      onClick={() => go(item.id)}
+                      className={`rounded-md px-3 py-2.5 text-left text-sm transition-colors hover:bg-accent ${
+                        activeSection === item.id ? "bg-accent font-medium" : ""
+                      }`}
+                    >
+                      {item.label}
+                    </button>
+                  )
+                )}
               </nav>
             </SheetContent>
           </Sheet>

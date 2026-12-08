@@ -1,8 +1,11 @@
+// FILE LOCATION: src/components/site/app.tsx — homepage composition only.
+// The "How We Test" section now lives on its own page (/how-we-test) — do NOT
+// re-add TrustSection here; the homepage stays spacious by design.
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
 import { Header } from "./header";
-import { Hero, Pillars, TrustSection, Footer } from "./sections";
+import { Hero, Pillars, Footer } from "./sections";
 import { CalculatorSection } from "./calculator";
 import { GuidesSection } from "./guides";
 import { NewsletterSection } from "./newsletter";
@@ -17,7 +20,7 @@ export default function App() {
 
   // Track which section is in view (scroll spy)
   useEffect(() => {
-    const ids = ["home", "calculator", "guides", "trust", "newsletter"];
+    const ids = ["home", "calculator", "guides", "newsletter"];
     const observer = new IntersectionObserver(
       (entries) => {
         for (const entry of entries) {
@@ -41,7 +44,6 @@ export default function App() {
         <Pillars />
         <CalculatorSection />
         <GuidesSection />
-        <TrustSection />
         <NewsletterSection />
       </main>
       <Footer onNavigate={scrollToSection} />
