@@ -18,6 +18,8 @@ export type Article = {
   metaDescription: string;
   targetKeyword: string;
   secondaryKeywords: string[];
+  /** Short human-readable label shown on guide cards (e.g. "US banking"). */
+  category: string;
   readMinutes: number;
   updated: string;
   blocks: ArticleBlock[];
@@ -35,6 +37,7 @@ export const ARTICLES: Article[] = [
       "best bank account for expats in the us",
       "no credit history bank account usa",
     ],
+    category: "US banking",
     readMinutes: 8,
     updated: "November 2026",
     blocks: [
@@ -155,6 +158,7 @@ export const ARTICLES: Article[] = [
       "bank wire vs wise cost",
       "cheapest way to send money abroad",
     ],
+    category: "Money transfers",
     readMinutes: 6,
     updated: "November 2026",
     blocks: [
@@ -243,6 +247,7 @@ export const ARTICLES: Article[] = [
       "revolut without ssn",
       "revolut for expats requirements",
     ],
+    category: "Neo-banking",
     readMinutes: 5,
     updated: "November 2026",
     blocks: [
@@ -333,6 +338,7 @@ export const ARTICLES: Article[] = [
       "wise account for expats",
       "open wise account without proof of address",
     ],
+    category: "Neo-banking",
     readMinutes: 6,
     updated: "December 2026",
     blocks: [
@@ -427,6 +433,7 @@ export const ARTICLES: Article[] = [
       "new to uk bank account requirements",
       "best bank account for expats uk",
     ],
+    category: "UK banking",
     readMinutes: 7,
     updated: "December 2026",
     blocks: [
@@ -552,6 +559,7 @@ export const ARTICLES: Article[] = [
       "investing as an expat beginner",
       "etoro demo account for beginners",
     ],
+    category: "Investing",
     readMinutes: 7,
     updated: "December 2026",
     blocks: [
@@ -660,6 +668,7 @@ export const ARTICLES: Article[] = [
       "send money abroad low fees",
       "wise vs western union fees",
     ],
+    category: "Global remittances",
     readMinutes: 9,
     updated: "December 2026",
     blocks: [
@@ -771,6 +780,7 @@ export const ARTICLES: Article[] = [
       "multi currency card travel fees",
       "banking without fixed address",
     ],
+    category: "Digital nomads",
     readMinutes: 8,
     updated: "December 2026",
     blocks: [
@@ -881,6 +891,7 @@ export const ARTICLES: Article[] = [
       "wise account details for clients",
       "receive money from foreign clients",
     ],
+    category: "Freelance income",
     readMinutes: 8,
     updated: "December 2026",
     blocks: [
