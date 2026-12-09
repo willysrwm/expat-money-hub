@@ -1,4 +1,4 @@
-// FILE LOCATION: src/app/guides/[slug]/page.tsx — article template for the 6 guides.
+// FILE LOCATION: src/app/guides/[slug]/page.tsx — article template for all guides.
 // Do NOT copy this file into src/app/ (the homepage has its own different page.tsx).
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -11,7 +11,7 @@ import { NewsletterSection } from "@/components/site/newsletter";
 
 type Params = { slug: string };
 
-// All 6 guides are pre-rendered as static HTML — fully indexable by Google.
+// All guides are pre-rendered as static HTML — fully indexable by Google.
 export function generateStaticParams(): Params[] {
   return ARTICLES.map((article) => ({ slug: article.slug }));
 }
@@ -52,7 +52,11 @@ export default async function GuidePage({ params }: { params: Promise<Params> })
   const article = articleBySlug(slug);
   if (!article) notFound();
 
-  const related = ARTICLES.filter((a) => a.slug !== article.slug).slice(0, 4);
+  // Related guides: same category first (keeps readers in their topic), then others.
+  const related = [
+    ...ARTICLES.filter((a) => a.slug !== article.slug && a.category === article.category),
+    ...ARTICLES.filter((a) => a.slug !== article.slug && a.category !== article.category),
+  ].slice(0, 4);
 
   return (
     <div className="flex min-h-screen flex-col">
