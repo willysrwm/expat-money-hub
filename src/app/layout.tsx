@@ -22,7 +22,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   other: {
-  "impact-site-verification": "09e13fd2-1863-42cc-8c2f-6ffd81a0c115",
+  "impact-site-verification": "50f6d19f-ac9e-48a3-8a6f-73db219b2fd9",
 },
   metadataBase: new URL(SITE.url),
   title: {
