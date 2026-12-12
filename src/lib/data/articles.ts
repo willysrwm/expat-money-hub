@@ -149,22 +149,24 @@ export const ARTICLES: Article[] = [
   },
   {
     slug: "wise-vs-traditional-bank-transfer-fees",
-    title: "Wise vs. Traditional Banks: What International Transfers Really Cost (2026)",
+    title: "Wise vs Bank Transfer: Real Fees, Exchange Rates and Hidden Costs (2026)",
     metaDescription:
-      "Wire fees, hidden FX margins, correspondent bank charges: see the real cost of an international transfer through a bank vs Wise, with a worked $5,000 example.",
+      "Wise vs bank transfer compared: wire fees, hidden exchange-rate margins and correspondent charges, with worked examples from $500 to $20,000. See the real cost before you send.",
     targetKeyword: "wise vs traditional bank transfer fees",
     secondaryKeywords: [
+      "wise vs bank transfer",
+      "wise vs bank exchange rates",
       "international transfer hidden fees",
       "bank wire vs wise cost",
       "cheapest way to send money abroad",
     ],
     category: "Money transfers",
-    readMinutes: 6,
-    updated: "November 2026",
+    readMinutes: 7,
+    updated: "December 2026",
     blocks: [
       {
         type: "p",
-        text: "The most expensive part of an international transfer is usually not the fee you are shown — it is the one you are not. Traditional banks make money on the exchange rate margin, a percentage quietly added on top of the \"free\" or low-fee wire. Multiply that by every transfer you make as an expat and the difference becomes a monthly budget line. Here is how to see it, measure it, and avoid it.",
+        text: "Wise vs bank transfer — which one actually costs less when you send money abroad? The most expensive part of an international transfer is usually not the fee you are shown — it is the one you are not. Traditional banks make money on the exchange rate margin, a percentage quietly added on top of the \"free\" or low-fee wire. Multiply that by every transfer you make as an expat and the difference becomes a monthly budget line. Here is how to see it, measure it, and avoid it.",
       },
       { type: "h2", text: "The three layers of a bank transfer cost" },
       {
@@ -179,20 +181,19 @@ export const ARTICLES: Article[] = [
         type: "p",
         text: "Modern multi-currency providers like Wise attack all three layers: transfers are priced as a small fixed fee plus a transparent percentage (typically well under 1% on major corridors), the exchange rate is the mid-market rate you can verify on any currency site, and there are no surprise intermediary deductions.",
       },
-      { type: "h2", text: "A worked example: sending $5,000 US to Europe" },
+      { type: "h2", text: "A worked example: from $500 to $20,000" },
       {
         type: "table",
-        head: ["Cost layer", "Traditional bank (estimate)", "Wise (estimate)"],
+        head: ["Amount sent", "Traditional bank (estimate)", "Wise (estimate)", "What you save"],
         rows: [
-          ["Wire / fixed fee", "$25.00", "$0.60"],
-          ["FX margin (2% vs ~0.45%)", "$100.00", "$22.50"],
-          ["Correspondent fees", "up to $15.00", "$0.00"],
-          ["Total cost", "≈ $125–140", "≈ $23"],
+          ["$500", "≈ $50", "≈ $3", "≈ $47"],
+          ["$5,000", "≈ $125–140", "≈ $23", "≈ $100+"],
+          ["$20,000", "≈ $425–440", "≈ $91", "≈ $335+"],
         ],
       },
       {
         type: "p",
-        text: "On a single $5,000 transfer, the traditional route can cost five times more — roughly $100 lost per transfer at typical margins. A family making one transfer a month loses a new phone every year without ever seeing a single fee on a statement. Use our calculator above to run your own amounts and corridor: the headline is free, and the full breakdown unlocks with the free newsletter.",
+        text: "Assumptions for this estimate: a typical bank wire ($25 fee, a 2% exchange-rate margin, up to $15 in correspondent charges) versus Wise priced as its small fixed fee plus roughly 0.45% on a major corridor such as USD to EUR. Exact figures vary by corridor and payment method — always check the live quote before sending. On a single $5,000 transfer the traditional route costs about five times more, and a family sending one transfer a month loses a new phone every year without ever seeing a fee on a statement. Use our calculator above to run your own amount and corridor: the headline is free, and the full breakdown unlocks with the free newsletter.",
       },
       {
         type: "cta",
@@ -201,19 +202,32 @@ export const ARTICLES: Article[] = [
         text: "Wise shows the exact fee and the guaranteed mid-market rate before you confirm any transfer — no estimate games.",
         buttonLabel: "Get a live quote on Wise",
       },
+      { type: "h2", text: "Wise vs bank exchange rates: where the real damage happens" },
+      {
+        type: "p",
+        text: "Fees are only half the story — the exchange rate is the other half. Wise converts at the mid-market rate, the midpoint between the buy and sell prices you can verify on any live currency site or on Google. Banks quote their own rate with their margin already baked in, often 1–3% on major pairs. The margin never appears as a line item: it is simply a worse rate than the real one.",
+      },
+      {
+        type: "p",
+        text: "Illustrative example: you send €5,000 to a US account. If the mid-market rate is 1.08 dollars per euro and your bank offers 1.05, you receive $150 less than the real rate — before any wire fee. Wise would apply the 1.08 rate and show its small fee separately, in dollars, before you confirm.",
+      },
+      {
+        type: "tip",
+        text: "The rate gap is invisible on statements — it shows up only as fewer dollars received. Compare the bank's quoted rate to the mid-market rate the same minute, and treat any difference as a hidden fee.",
+      },
       { type: "h2", text: "When a traditional bank is still the right choice" },
       {
         type: "p",
         text: "Fairness matters: for very large, regulated transfers (property purchases, business settlements), a bank gives you a named contact, same-day SWIFT tracking and a paper trail your lawyer may require. For cash deposits and local banking, you need a bank account anyway. The rational setup most expats land on: keep the bank for local banking, and route international conversions through a transparent provider.",
       },
-      { type: "h2", text: "How to verify the margin your bank charges" },
+      { type: "h2", text: "How to turn one comparison into a yearly savings figure" },
       {
         type: "list",
         items: [
-          "Note the exchange rate your bank quotes for a transfer.",
-          "Compare it to the mid-market rate published the same minute (any live currency site).",
-          "The gap between the two, as a percentage, is the margin — multiply it by your yearly transfer volume.",
-          "Ask the bank for the \"all-in rate\" in writing; vague answers are themselves informative.",
+          "Take the rate gap you just measured (or the table above) as the cost of one transfer.",
+          "Multiply it by how often you send: monthly expat transfers turn a $100 gap into $1,200 a year.",
+          "Add the visible wire fees to get your true annual cost of banking the old way.",
+          "Ask the bank for the \"all-in rate\" in writing before your next transfer; vague answers are themselves informative.",
         ],
       },
       {
@@ -224,6 +238,14 @@ export const ARTICLES: Article[] = [
       {
         type: "faq",
         items: [
+          {
+            q: "Is Wise cheaper than a bank transfer?",
+            a: "For international transfers, almost always. Banks typically charge a flat wire fee plus a 1–3% exchange-rate margin, while Wise charges a small fixed fee plus a transparent percentage — usually well under 1% on major corridors. For tiny transfers inside the same currency area (for example SEPA in euros), a bank can be effectively free, so check per case.",
+          },
+          {
+            q: "Does Wise really use the real exchange rate?",
+            a: "Yes — Wise converts at the mid-market rate, the midpoint between buy and sell prices you can verify on any live currency site, and shows its fee separately. Banks quote a rate that already includes their margin, which is why the same transfer receives less money.",
+          },
           {
             q: "Is Wise safe for large amounts?",
             a: "Wise is a regulated financial institution in each market it operates in and safeguards client funds per local rules. For very large one-off transfers, some users split amounts across providers; always check the official safeguarding page.",
