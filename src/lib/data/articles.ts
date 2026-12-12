@@ -28,22 +28,41 @@ export type Article = {
 export const ARTICLES: Article[] = [
   {
     slug: "us-bank-account-new-arrivals-no-credit-history",
-    title: "US Bank Account for New Arrivals: 7 Realistic Options With No Credit History",
+    title: "No Credit Check Bank Account (US): 7 Realistic Options for New Arrivals (2026)",
     metaDescription:
-      "Just moved to the US and have no credit history? Here are 7 realistic ways to get a working bank account, what documents you need, and which mistakes to avoid.",
-    targetKeyword: "us bank account for new arrivals no credit history",
+      "Can you open a US bank account with no credit check? Yes — here is what banks actually verify, 7 options that approve newcomers, and the documents to prepare.",
+    targetKeyword: "bank account no credit check",
     secondaryKeywords: [
+      "bank accounts with no credit check",
+      "us bank account for new arrivals no credit history",
       "open us bank account without ssn",
-      "best bank account for expats in the us",
       "no credit history bank account usa",
+      "best bank account for expats in the us",
     ],
     category: "US banking",
-    readMinutes: 8,
-    updated: "November 2026",
+    readMinutes: 9,
+    updated: "December 2026",
     blocks: [
       {
         type: "p",
-        text: "You have just landed in the United States, your paperwork is still in progress, and every bank website seems to ask for a Social Security Number, a credit score, or both. The good news: you do not need a credit history to hold money safely in the US. Credit history matters for loans and credit cards, not for the basic account you need to receive your salary and pay rent. This guide walks through the realistic options, in the order most newcomers actually use them.",
+        text: "Yes — you can open a US bank account with no credit check. For a checking account, banks verify identity and address, not your credit score; credit history only matters for credit cards, loans and overdrafts. The real gate for newcomers is paperwork: an SSN or ITIN helps at some institutions, but several strong options work without one. Here are the 7 realistic options, in the order most newcomers actually use them.",
+      },
+      { type: "h2", text: "Do US banks run credit checks?" },
+      {
+        type: "p",
+        text: "For a standard checking or savings account, no credit check is involved. Banks run identity verification (KYC) — legal name, date of birth, address, ID number — and screen for account fraud. What newcomers actually run into is a different kind of check:",
+      },
+      {
+        type: "list",
+        items: [
+          "ChexSystems: the US banking-history registry. It tracks closed accounts and unpaid fees — not credit. A blank record (your case, as a newcomer) is fine; only a negative history causes refusals.",
+          "Overdraft protection and credit lines: these are credit products and can involve a hard inquiry. Skip them in your first months.",
+          "SSN or ITIN: required by full US institutions, but not by all providers — a paperwork question, not a credit one.",
+        ],
+      },
+      {
+        type: "p",
+        text: "And if a US bank has refused you before, \"second chance checking\" accounts exist precisely for that case — simplified accounts with no credit check. As a newcomer with no US banking history, you are on the clean side of the ledger: your challenge is documents, not scores.",
       },
       { type: "h2", text: "Why it feels hard (and why it is not)" },
       {
@@ -86,7 +105,7 @@ export const ARTICLES: Article[] = [
       { type: "h3", text: "3–4. US neobanks built for simplicity (SoFi and similar)" },
       {
         type: "p",
-        text: "App-based US institutions such as SoFi bundle checking, savings and investing with no monthly account fees. They are genuinely beginner-friendly, but they are full US financial institutions: expect to provide an SSN or ITIN during signup. Once your number arrives, they become one of the smoothest accounts to run day to day.",
+        text: "App-based US institutions such as SoFi bundle checking, savings and investing with no monthly account fees, and a checking account involves no credit check. They are full US financial institutions though: expect to provide an SSN or ITIN during signup. Once your number arrives, they become one of the smoothest accounts to run day to day.",
       },
       {
         type: "cta",
@@ -98,7 +117,7 @@ export const ARTICLES: Article[] = [
       { type: "h3", text: "5–6. Traditional banks with newcomer-friendly branches" },
       {
         type: "p",
-        text: "Large retail banks (the names everyone knows) still have one advantage: you can walk into a branch with your passport and lease and let a human handle the paperwork. Several major banks offer accounts specifically marketed to international customers or students, sometimes with a local-address requirement and a monthly fee that is waived under simple conditions (direct deposit, minimum balance). Call ahead and ask exactly which documents their branch accepts for newcomers — policies differ from state to state.",
+        text: "Large retail banks (the names everyone knows) still have one advantage: you can walk into a branch with your passport and lease and let a human handle the paperwork. Several major banks offer accounts specifically marketed to international customers or students, sometimes with a local-address requirement and a monthly fee that is waived under simple conditions (direct deposit, minimum balance). The checking account itself involves no credit check — the screen is identity and banking history. Call ahead and ask exactly which documents their branch accepts for newcomers: policies differ from state to state.",
       },
       { type: "h3", text: "7. A credit-union account for the long run" },
       {
@@ -108,13 +127,13 @@ export const ARTICLES: Article[] = [
       { type: "h2", text: "Comparison at a glance" },
       {
         type: "table",
-        head: ["Option", "SSN/ITIN often required?", "Best for", "Speed"],
+        head: ["Option", "SSN/ITIN often required?", "Credit check?", "Best for", "Speed"],
         rows: [
-          ["Wise (multi-currency)", "Usually not for the base account", "First weeks, receiving money from abroad", "Same day"],
-          ["Revolut (US)", "Sometimes, per feature", "Everyday card spending", "1–3 days"],
-          ["SoFi and similar neobanks", "Yes", "Long-term US banking", "1–3 days"],
-          ["Traditional bank (branch)", "Varies", "Cash deposits, in-person help", "Same week"],
-          ["Credit union", "Varies", "Low-fee everyday banking", "Same week"],
+          ["Wise (multi-currency)", "Usually not for the base account", "No", "First weeks, receiving money from abroad", "Same day"],
+          ["Revolut (US)", "Sometimes, per feature", "No", "Everyday card spending", "1–3 days"],
+          ["SoFi and similar neobanks", "Yes", "No for checking", "Long-term US banking", "1–3 days"],
+          ["Traditional bank (branch)", "Varies", "No — ChexSystems instead", "Cash deposits, in-person help", "Same week"],
+          ["Credit union", "Varies", "Usually no", "Low-fee everyday banking", "Same week"],
         ],
       },
       { type: "h2", text: "Mistakes that cost newcomers money" },
@@ -124,6 +143,7 @@ export const ARTICLES: Article[] = [
           "Letting a salary arrive in cash because \"no bank would take me\" — a landing account fixes this in days, not months.",
           "Converting large amounts at airport rates or via unregulated exchangers — the FX margin alone is often 2–4%.",
           "Applying for credit cards before building 6 months of account history — rejections also leave traces on your file.",
+          "Adding overdraft protection to a first checking account — it is a small credit line and can trigger a hard inquiry. You do not need it in month one.",
           "Ignoring the monthly fee conditions — a $12/month fee is $144/year for nothing.",
         ],
       },
@@ -131,6 +151,14 @@ export const ARTICLES: Article[] = [
       {
         type: "faq",
         items: [
+          {
+            q: "Can I open a US bank account with no credit check?",
+            a: "Yes. A standard checking or savings account involves identity verification, not a credit check — banks may look at ChexSystems (banking history) instead of your credit score. Credit checks start with credit products: overdraft lines, credit cards and loans.",
+          },
+          {
+            q: "What checking account options help newcomers?",
+            a: "Three layers work in sequence: a multi-currency landing account (Wise) opened before arrival and usable immediately; a neobank checking account (SoFi and similar) once your SSN or ITIN exists; and a traditional bank branch for cash deposits and in-person help. None of the three requires a credit check for the checking account itself.",
+          },
           {
             q: "Can I open a US account before I physically arrive?",
             a: "Traditional banks usually require in-person identity verification. Digital providers like Wise are designed exactly for this phase: you can open and fund the account from abroad, then use it immediately on arrival.",
