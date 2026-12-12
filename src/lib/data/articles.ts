@@ -446,22 +446,40 @@ export const ARTICLES: Article[] = [
   },
   {
     slug: "uk-bank-account-new-arrival-no-credit-history",
-    title: "UK Bank Account for New Arrivals: 6 Realistic Options With No Credit History",
+    title: "No Credit Check Bank Account UK: 7 Realistic Options for New Arrivals (2026)",
     metaDescription:
-      "New to the UK with no credit history? Six realistic ways to get a working account, what proof of address banks actually accept, and the mistakes to avoid.",
-    targetKeyword: "uk bank account for new arrivals",
+      "Can you open a UK bank account with no credit check? Yes — here is what banks actually verify, the 7 options that approve newcomers, and the documents to prepare.",
+    targetKeyword: "no credit check bank account uk",
     secondaryKeywords: [
+      "uk bank account for new arrivals",
       "open uk bank account without credit history",
+      "basic bank account no credit check",
       "new to uk bank account requirements",
       "best bank account for expats uk",
     ],
     category: "UK banking",
-    readMinutes: 7,
+    readMinutes: 8,
     updated: "December 2026",
     blocks: [
       {
         type: "p",
-        text: "New to the UK? You need an account to receive your salary, pay rent and get a phone contract — but many banks ask for paperwork you only obtain after settling. The good news is the same as for the US: a basic UK account is an identity-verification process, not a credit decision. No credit history is required. What you must actually solve is documents: identity and proof of a UK address.",
+        text: "Yes — you can open a UK bank account with no credit check. For a standard current account, banks verify identity (passport or eVisa) and address, not credit history. Credit only matters when you apply for an overdraft, and every major UK bank must offer a fee-free basic bank account with no credit check at all. What you actually need to solve is paperwork: who you are and where you live.",
+      },
+      { type: "h2", text: "Do UK banks actually run credit checks?" },
+      {
+        type: "p",
+        text: "For a current account, no hard credit check is involved. Banks run an identity verification (KYC) and, at some providers, a soft search of your credit file — it leaves no trace visible to lenders and does not affect your score. What they screen for is identity fraud, not creditworthiness. Two exceptions to know:",
+      },
+      {
+        type: "list",
+        items: [
+          "Overdrafts: requesting one is a credit application, and that is where a hard check can happen. Skip the overdraft in your first months and you skip the check entirely.",
+          "Paid or packaged accounts with bundled perks: some are underwritten like credit products. Choose a free standard account and this never comes up.",
+        ],
+      },
+      {
+        type: "p",
+        text: "There is also a guaranteed fallback: the basic bank account. All major UK banks committed to offering one — no monthly fee, no overdraft, no credit check, even with a poor or missing credit history. It is a legitimate starting point, not a downgrade, and you can upgrade to a full current account once you are settled.",
       },
       { type: "h2", text: "Why it feels like a catch-22 (and how to break it)" },
       {
@@ -472,13 +490,13 @@ export const ARTICLES: Article[] = [
       {
         type: "list",
         items: [
-          "Proof of identity: passport, and for some statuses a Biometric Residence Permit or an eVisa share code.",
+          "Proof of identity: a valid passport, plus proof of your UK immigration status — most newcomers now use the eVisa share code (BRP cards were phased out at the end of 2024).",
           "Proof of UK address: tenancy agreement, utility bill or UK bank statement; many providers also accept an employer letter, and universities issue enrollment letters for students.",
           "Your current visa or immigration status, checked digitally in most cases.",
           "A UK phone number helps for verification codes — get a UK SIM early, it costs almost nothing.",
         ],
       },
-      { type: "h2", text: "The 6 options, from fastest to most established" },
+      { type: "h2", text: "The 7 options, from fastest to most established" },
       { type: "h3", text: "1. A Wise account as your landing account" },
       {
         type: "p",
@@ -503,22 +521,27 @@ export const ARTICLES: Article[] = [
         text: "Check eligibility and current sign-up requirements directly on Revolut's official site — it takes about 10 minutes.",
         buttonLabel: "Open Revolut's official page",
       },
-      { type: "h3", text: "3. App-based challenger banks (Monzo, Starling and similar)" },
+      { type: "h3", text: "3. App-based challenger banks (Monzo, Starling, Chase UK)" },
       {
         type: "p",
-        text: "The UK is the world capital of app-first banking: challengers like Monzo and Starling built their reputation on fast, fully digital onboarding, and many newcomers get their first real UK account this way. They still require a UK address and identity check, and eligibility rules change regularly — verify current requirements on their official sites before applying.",
+        text: "The UK is the world capital of app-first banking: challengers like Monzo, Starling and Chase UK built their reputation on fast, fully digital onboarding — a passport photo, a selfie and a UK address — and many newcomers get their first real UK account this way. None of the three runs a hard credit check for a standard current account. Eligibility rules change regularly, so verify current requirements on their official sites before applying.",
       },
-      { type: "h3", text: "4. High-street banks with newcomer-friendly branches" },
+      { type: "h3", text: "4. The basic bank account: the official no-credit-check option" },
+      {
+        type: "p",
+        text: "Every major high-street bank (Barclays, HSBC, Lloyds, NatWest, Santander and others) offers a basic bank account: no monthly fee, a debit card, direct debits and online payments — and no credit check by design. It has no overdraft, which is exactly why approval does not depend on your credit history. You can apply online or in branch; bring your passport and proof of address. For newcomers with unusual documents or no credit file at all, it is the most certain yes in UK banking.",
+      },
+      { type: "h3", text: "5. High-street banks with newcomer-friendly branches" },
       {
         type: "p",
         text: "The big retail names offer in-branch onboarding, which helps when your documents are unusual — older passports, complex names, first-time UK visa statuses. Several run accounts marketed to international customers or students, sometimes with a monthly fee waived under simple conditions. Call ahead and ask exactly which documents your local branch accepts: policies differ between banks and even between branches.",
       },
-      { type: "h3", text: "5. Credit unions for low-fee everyday banking" },
+      { type: "h3", text: "6. Credit unions for low-fee everyday banking" },
       {
         type: "p",
         text: "Member-owned and community-based, credit unions are a calm, low-fee second account once your address is stable. They rarely advertise, which is why they are missing from most 'best bank' lists — locals like them exactly for that.",
       },
-      { type: "h3", text: "6. Your home bank's UK arm" },
+      { type: "h3", text: "7. Your home bank's UK arm" },
       {
         type: "p",
         text: "If your bank at home has UK operations, ask about transferring your customer file or opening an international account before you move. It is rarely the cheapest option long-term, but it can be the fastest when your file already exists.",
@@ -530,7 +553,8 @@ export const ARTICLES: Article[] = [
         rows: [
           ["Wise (landing account)", "Not at first — your current address", "No", "Arriving with working money"],
           ["Revolut (UK)", "Yes, verifiable", "No", "Everyday card spending"],
-          ["Challenger banks (Monzo, Starling…)", "Yes", "No", "First full UK account"],
+          ["Challenger banks (Monzo, Starling, Chase UK)", "Yes", "No hard check", "First full UK account"],
+          ["Basic bank account (high-street)", "Yes", "No — no check at all", "Maximum certainty, no overdraft"],
           ["High-street bank (branch)", "Yes", "No", "Complex documents, cash deposits"],
           ["Credit union", "Yes, local", "No", "Low-fee everyday banking"],
           ["Home bank's UK arm", "Varies", "No", "Speed via existing relationship"],
@@ -544,6 +568,7 @@ export const ARTICLES: Article[] = [
           "Converting your savings at airport bureaus — the margin alone is often several percent.",
           "Paying a monthly account fee without checking the waiver conditions (minimum balance, direct deposit).",
           "Applying for credit products before 6 months of account history — rejections leave traces on your file.",
+          "Requesting an overdraft with your first account — it is a credit application and the only place a hard check typically hides. Decline it politely for now.",
         ],
       },
       {
@@ -555,16 +580,24 @@ export const ARTICLES: Article[] = [
         type: "faq",
         items: [
           {
+            q: "Can I open a UK bank account with no credit check?",
+            a: "Yes. Standard current accounts rely on identity and address verification; some banks add a soft search that does not affect your credit file. Overdrafts are the exception — they are credit products. And every major UK bank must offer a fee-free basic bank account with no credit check at all.",
+          },
+          {
+            q: "Will opening a UK bank account affect my credit score?",
+            a: "Not the account itself. Most current-account applications involve no hard search, and account activity is not reported to credit reference agencies — it neither helps nor hurts your score. UK credit building starts later, with products like a credit-builder credit card used responsibly.",
+          },
+          {
+            q: "What is a basic bank account?",
+            a: "A no-frills current account the major UK banks committed to offering: no monthly fee, no overdraft, no credit check — just a debit card, direct debits and payments. It is designed for people with poor or no credit history, and new arrivals use it as a legitimate stepping stone.",
+          },
+          {
             q: "Can I open a UK account before arriving?",
             a: "Full UK banks generally require you to be resident and verifiable at a UK address. The standard pattern is a landing account (Wise) opened from abroad, then UK accounts after arrival — exactly the order our guides recommend.",
           },
           {
             q: "What counts as proof of address?",
             a: "Tenancy agreement, utility bill or UK bank statement usually; employer letters and university enrollment letters are widely accepted too. Ask the provider's support for their current list — it varies and changes.",
-          },
-          {
-            q: "Will this build my credit score?",
-            a: "No. Account activity is not reported to credit reference agencies. UK credit building starts later, with products like a credit-builder credit card used responsibly.",
           },
         ],
       },
